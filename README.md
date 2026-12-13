@@ -1,5 +1,9 @@
 # PMBus 波形分析仪 0.3
 
+[Windows 下载](releases/v0.3.0/PMBus-Windows-x64.zip) · [公开测试集](releases/v0.3.0/PMBus-public-cases.zip) · [测试代码和合成图](tests/) · [运行截图与日志](releases/v0.3.0/proof/)
+
+公开测试集含 212 张原图与 5 个校准工程。下载 ZIP 后解压，按 [验证记录](docs/validation.md) 运行。程序与源码包对应 v0.3.0 标签。
+
 [需求与实现进度](docs/product.md) · [技术方案与架构](docs/architecture.md) · [验证与复现](docs/validation.md) · [公开样本及许可](docs/public-samples.md)
 
 ![分析界面](docs/screen.png)

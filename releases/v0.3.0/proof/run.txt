@@ -1,0 +1,34 @@
+HTML identical to EXE resource
+pec START ADDR 0x40 W ACK CMD 0x21 ACK DATA L 0x34 ACK DATA H 0x12 ACK PEC 0xCE ACK STOP 45 拍 · 0 未知 · 0 修正 !
+PEC 不匹配，计算值 0xCA，图中为 0xCE。
+核对地址字节的 R/W 位、命令与数据顺序。组合读的两次地址都应参与 CRC。
+unknown START ADDR 0x40 W ACK CMD 0x21 ACK DATA L 0x34 ACK DATA H 0x12 ACK PEC 0x?? ACK STOP 45 拍 · 1 未知 · 1 修正 !
+存在未知位，PEC 无法验证。
+!
+存在未知位 X，请放大或手动校准。
+!
+分辨率或通道覆盖不足，建议复核采样点。
+corrected START ADDR 0x40 W ACK CMD 0x21 ACK DATA L 0x34 ACK DATA H 0x12 ACK PEC 0xCA ACK STOP 45 拍 · 0 未知 · 1 修正 ✓
+PEC 校验通过，CRC-8 = 0xCA。
+275 START ADDR 0x47 W ACK 9 拍 · 0 未知 · 0 修正 !
+右侧没有可确认的 STOP，事务结束和 PEC 暂不判定。
+i
+发现 1 处较长 SCL 低电平。可能是低时钟延展或主机暂停。
+276 START ADDR 0x47 W ACK? STOP 9 拍 · 0 未知 · 0 修正 !
+应答位与 STOP 候选冲突，第 9 拍可能有 SDA 跳变，ACK/NACK 待确认。
+!
+左侧缺少 START，字节边界为候选，仍需确认。
+!
+字节不完整，末段可见 1 位
+zoom START ADDR 0x47 W ACK? STOP 9 拍 · 0 未知 · 0 修正 !
+应答位与 STOP 候选冲突，第 9 拍可能有 SDA 跳变，ACK/NACK 待确认。
+!
+左侧缺少 START，字节边界为候选，仍需确认。
+!
+字节不完整，末段可见 1 位
+010 START ADDR 0x0B W NACK STOP 9 拍 · 0 未知 · 0 修正 !
+ADDR 阶段 未见从机 ACK。
+复核 7 位地址、器件供电与复位状态，再检查第九拍的 SDA 电平。
+027 START ADDR 0x0B W ACK 9 拍 · 0 未知 · 0 修正 !
+右侧没有可确认的 STOP，事务结束和 PEC 暂不判定。
+Page errors and external requests []
