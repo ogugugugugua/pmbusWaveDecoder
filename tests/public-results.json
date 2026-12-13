@@ -1,0 +1,1828 @@
+[
+ {
+  "key": 0,
+  "clock": 45,
+  "data": 20,
+  "pulses": 45,
+  "edges": 1,
+  "prefix": "",
+  "manualExpected": "ACK",
+  "manualObservation": "ACK",
+  "manualMatch": true
+ },
+ {
+  "key": 1,
+  "clock": 230,
+  "data": 270,
+  "pulses": 9,
+  "edges": 5,
+  "prefix": "",
+  "manualExpected": "NACK",
+  "manualObservation": "NACK",
+  "manualMatch": true
+ },
+ {
+  "key": 7,
+  "clock": 230,
+  "data": 300,
+  "pulses": 112,
+  "edges": 5,
+  "prefix": "84A 00N 00N 00A ??N"
+ },
+ {
+  "key": 8,
+  "clock": 110,
+  "data": 35,
+  "pulses": 91,
+  "edges": 11,
+  "prefix": "00A 20A"
+ },
+ {
+  "key": 9,
+  "clock": 110,
+  "data": 35,
+  "pulses": 1,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 10,
+  "clock": 35,
+  "data": 110,
+  "pulses": 9,
+  "edges": 2,
+  "prefix": "16N",
+  "expected": "16N",
+  "match": true,
+  "eventSequence": [
+   "START",
+   "STOP"
+  ],
+  "visibleMatch": true
+ },
+ {
+  "key": 12,
+  "clock": 230,
+  "data": 30,
+  "pulses": 15,
+  "edges": 3,
+  "prefix": ""
+ },
+ {
+  "key": 23,
+  "clock": 20,
+  "data": 150,
+  "pulses": 0,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 26,
+  "clock": 50,
+  "data": 180,
+  "pulses": 6,
+  "edges": 5,
+  "prefix": "",
+  "expected": "16N",
+  "match": false,
+  "manualObservation": "16N",
+  "manualMatch": true,
+  "manualExpected": "16N"
+ },
+ {
+  "key": 27,
+  "clock": 60,
+  "data": 180,
+  "pulses": 9,
+  "edges": 1,
+  "prefix": "16A",
+  "expected": "16A",
+  "match": true
+ },
+ {
+  "key": 31,
+  "clock": 245,
+  "data": 355,
+  "pulses": 18,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 33,
+  "clock": 235,
+  "data": 355,
+  "pulses": 109,
+  "edges": 27,
+  "prefix": "39N 61N"
+ },
+ {
+  "key": 38,
+  "clock": 205,
+  "data": 30,
+  "pulses": 20,
+  "edges": 2,
+  "prefix": ""
+ },
+ {
+  "key": 39,
+  "clock": 210,
+  "data": 30,
+  "pulses": 25,
+  "edges": 7,
+  "prefix": ""
+ },
+ {
+  "key": 47,
+  "clock": 265,
+  "data": 75,
+  "pulses": 21,
+  "edges": 10,
+  "prefix": "00A 00?"
+ },
+ {
+  "key": 48,
+  "clock": 70,
+  "data": 195,
+  "pulses": 25,
+  "edges": 6,
+  "prefix": ""
+ },
+ {
+  "key": 49,
+  "clock": 70,
+  "data": 215,
+  "pulses": 37,
+  "edges": 5,
+  "prefix": "07N ??A FFN FFA"
+ },
+ {
+  "key": 50,
+  "clock": 60,
+  "data": 0,
+  "pulses": 19,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 51,
+  "clock": 45,
+  "data": 70,
+  "pulses": 41,
+  "edges": 30,
+  "prefix": ""
+ },
+ {
+  "key": 52,
+  "clock": 45,
+  "data": 70,
+  "pulses": 42,
+  "edges": 5,
+  "prefix": "FFN EFN ???"
+ },
+ {
+  "key": 54,
+  "clock": 210,
+  "data": 185,
+  "pulses": 43,
+  "edges": 3,
+  "prefix": "FFN FFN FFN"
+ },
+ {
+  "key": 58,
+  "clock": 180,
+  "data": 60,
+  "pulses": 4,
+  "edges": 7,
+  "prefix": ""
+ },
+ {
+  "key": 59,
+  "clock": 30,
+  "data": 60,
+  "pulses": 61,
+  "edges": 2,
+  "prefix": ""
+ },
+ {
+  "key": 60,
+  "clock": 40,
+  "data": 180,
+  "pulses": 13,
+  "edges": 3,
+  "prefix": "21N"
+ },
+ {
+  "key": 61,
+  "clock": 180,
+  "data": 60,
+  "pulses": 18,
+  "edges": 3,
+  "prefix": "50A 51A",
+  "expected": "50A 51A",
+  "match": true
+ },
+ {
+  "key": 62,
+  "clock": 180,
+  "data": 250,
+  "pulses": 9,
+  "edges": 2,
+  "prefix": "50N"
+ },
+ {
+  "key": 70,
+  "clock": 35,
+  "data": 240,
+  "pulses": 5,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 73,
+  "clock": 35,
+  "data": 240,
+  "pulses": 7,
+  "edges": 2,
+  "prefix": ""
+ },
+ {
+  "key": 75,
+  "clock": 35,
+  "data": 240,
+  "pulses": 14,
+  "edges": 1,
+  "prefix": "85A"
+ },
+ {
+  "key": 79,
+  "clock": 60,
+  "data": 180,
+  "pulses": 54,
+  "edges": 7,
+  "prefix": "80A 81A 0BA D4N 81A 0BN"
+ },
+ {
+  "key": 80,
+  "clock": 65,
+  "data": 190,
+  "pulses": 54,
+  "edges": 6,
+  "prefix": "80A 81A 0BA D4N 81A 0BN"
+ },
+ {
+  "key": 81,
+  "clock": 60,
+  "data": 180,
+  "pulses": 38,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 82,
+  "clock": 90,
+  "data": 175,
+  "pulses": 51,
+  "edges": 6,
+  "prefix": "81A 00A 00A"
+ },
+ {
+  "key": 83,
+  "clock": 225,
+  "data": 175,
+  "pulses": 54,
+  "edges": 5,
+  "prefix": "??A 00A 00A 00A 00A"
+ },
+ {
+  "key": 96,
+  "clock": 180,
+  "data": 300,
+  "pulses": 8,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 98,
+  "clock": 105,
+  "data": 60,
+  "pulses": 10,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 105,
+  "clock": 140,
+  "data": 185,
+  "pulses": 28,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 106,
+  "clock": 195,
+  "data": 100,
+  "pulses": 92,
+  "edges": 13,
+  "prefix": "00A 00A ??N F0A 00A"
+ },
+ {
+  "key": 107,
+  "clock": 180,
+  "data": 60,
+  "pulses": 35,
+  "edges": 4,
+  "prefix": "E8A 80A E9A 81?"
+ },
+ {
+  "key": 108,
+  "clock": 180,
+  "data": 60,
+  "pulses": 18,
+  "edges": 2,
+  "prefix": "E8A 80A"
+ },
+ {
+  "key": 109,
+  "clock": 180,
+  "data": 60,
+  "pulses": 18,
+  "edges": 2,
+  "prefix": "E9A 80N"
+ },
+ {
+  "key": 110,
+  "clock": 180,
+  "data": 60,
+  "pulses": 36,
+  "edges": 4,
+  "prefix": "E0A 0CA E1A 00N"
+ },
+ {
+  "key": 111,
+  "clock": 180,
+  "data": 60,
+  "pulses": 18,
+  "edges": 2,
+  "prefix": "E0A 0CA"
+ },
+ {
+  "key": 112,
+  "clock": 180,
+  "data": 60,
+  "pulses": 18,
+  "edges": 2,
+  "prefix": "E1A 00N"
+ },
+ {
+  "key": 116,
+  "clock": 240,
+  "data": 355,
+  "pulses": 17,
+  "edges": 1,
+  "prefix": "C4A 36?",
+  "expected": "C4A",
+  "match": true
+ },
+ {
+  "key": 117,
+  "clock": 240,
+  "data": 355,
+  "pulses": 17,
+  "edges": 1,
+  "prefix": "C4A 24?"
+ },
+ {
+  "key": 118,
+  "clock": 355,
+  "data": 205,
+  "pulses": 8,
+  "edges": 25,
+  "prefix": ""
+ },
+ {
+  "key": 119,
+  "clock": 205,
+  "data": 355,
+  "pulses": 87,
+  "edges": 5,
+  "prefix": "00A 00A 00A"
+ },
+ {
+  "key": 123,
+  "clock": 45,
+  "data": 135,
+  "pulses": 12,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 124,
+  "clock": 45,
+  "data": 135,
+  "pulses": 55,
+  "edges": 4,
+  "prefix": "70A A2A 71A F8A"
+ },
+ {
+  "key": 131,
+  "clock": 230,
+  "data": 60,
+  "pulses": 201,
+  "edges": 6,
+  "prefix": "7EA 40A 00A C0A C0A C0A FFA FFA FF? 00A"
+ },
+ {
+  "key": 132,
+  "clock": 220,
+  "data": 60,
+  "pulses": 22,
+  "edges": 2,
+  "prefix": "7EA 40A"
+ },
+ {
+  "key": 133,
+  "clock": 220,
+  "data": 60,
+  "pulses": 10,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 136,
+  "clock": 60,
+  "data": 300,
+  "pulses": 28,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 137,
+  "clock": 60,
+  "data": 180,
+  "pulses": 40,
+  "edges": 3,
+  "prefix": "ECA D0A EDA 60N"
+ },
+ {
+  "key": 138,
+  "clock": 60,
+  "data": 180,
+  "pulses": 37,
+  "edges": 3,
+  "prefix": "ECA F3A EDA 0CN"
+ },
+ {
+  "key": 140,
+  "clock": 45,
+  "data": 220,
+  "pulses": 98,
+  "edges": 10,
+  "prefix": ""
+ },
+ {
+  "key": 143,
+  "clock": 60,
+  "data": 300,
+  "pulses": 27,
+  "edges": 2,
+  "prefix": "34A 0AA 09A"
+ },
+ {
+  "key": 144,
+  "clock": 60,
+  "data": 300,
+  "pulses": 9,
+  "edges": 2,
+  "prefix": "34N"
+ },
+ {
+  "key": 145,
+  "clock": 180,
+  "data": 350,
+  "pulses": 19,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 148,
+  "clock": 120,
+  "data": 60,
+  "pulses": 45,
+  "edges": 3,
+  "prefix": "34A 01A 35A 00A 00N"
+ },
+ {
+  "key": 151,
+  "clock": 180,
+  "data": 300,
+  "pulses": 60,
+  "edges": 3,
+  "prefix": "A0A 00A 00A A1A 3AA 00A",
+  "expected": "A0A 00A 00A A1A 3AA 00A",
+  "match": true
+ },
+ {
+  "key": 152,
+  "clock": 180,
+  "data": 300,
+  "pulses": 56,
+  "edges": 3,
+  "prefix": "A0A 00A 08A A1A 00A 00A",
+  "expected": "A0A 00A 08A A1A 00A 00A",
+  "match": true
+ },
+ {
+  "key": 153,
+  "clock": 180,
+  "data": 300,
+  "pulses": 8,
+  "edges": 1,
+  "prefix": "???"
+ },
+ {
+  "key": 154,
+  "clock": 180,
+  "data": 300,
+  "pulses": 5,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 155,
+  "clock": 300,
+  "data": 180,
+  "pulses": 1,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 156,
+  "clock": 300,
+  "data": 180,
+  "pulses": 3,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 160,
+  "clock": 110,
+  "data": 60,
+  "pulses": 19,
+  "edges": 1,
+  "prefix": "D0A 00A",
+  "expected": "D0A",
+  "match": true
+ },
+ {
+  "key": 161,
+  "clock": 60,
+  "data": 110,
+  "pulses": 0,
+  "edges": 2,
+  "prefix": ""
+ },
+ {
+  "key": 162,
+  "clock": 110,
+  "data": 60,
+  "pulses": 14,
+  "edges": 2,
+  "prefix": ""
+ },
+ {
+  "key": 168,
+  "clock": 180,
+  "data": 60,
+  "pulses": 36,
+  "edges": 3,
+  "prefix": "52A 92A 53A 44N"
+ },
+ {
+  "key": 173,
+  "clock": 60,
+  "data": 30,
+  "pulses": 24,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 177,
+  "clock": 180,
+  "data": 60,
+  "pulses": 24,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 178,
+  "clock": 60,
+  "data": 180,
+  "pulses": 11,
+  "edges": 3,
+  "prefix": "78N",
+  "expected": "78N",
+  "match": true
+ },
+ {
+  "key": 179,
+  "clock": 180,
+  "data": 60,
+  "pulses": 10,
+  "edges": 2,
+  "prefix": "78N"
+ },
+ {
+  "key": 181,
+  "clock": 180,
+  "data": 240,
+  "pulses": 105,
+  "edges": 14,
+  "prefix": "FFN FFN FFN FFN 80A 07N E6?"
+ },
+ {
+  "key": 182,
+  "clock": 215,
+  "data": 70,
+  "pulses": 0,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 190,
+  "clock": 50,
+  "data": 210,
+  "pulses": 5,
+  "edges": 41,
+  "prefix": ""
+ },
+ {
+  "key": 191,
+  "clock": 50,
+  "data": 210,
+  "pulses": 3,
+  "edges": 21,
+  "prefix": ""
+ },
+ {
+  "key": 195,
+  "clock": 60,
+  "data": 180,
+  "pulses": 3,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 196,
+  "clock": 60,
+  "data": 180,
+  "pulses": 6,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 197,
+  "clock": 60,
+  "data": 180,
+  "pulses": 6,
+  "edges": 2,
+  "prefix": ""
+ },
+ {
+  "key": 199,
+  "clock": 175,
+  "data": 145,
+  "pulses": 20,
+  "edges": 2,
+  "prefix": "??? D0?"
+ },
+ {
+  "key": 203,
+  "clock": 60,
+  "data": 180,
+  "pulses": 63,
+  "edges": 2,
+  "prefix": "89A 63A B5A B3A 60A AFA 06N"
+ },
+ {
+  "key": 204,
+  "clock": 60,
+  "data": 180,
+  "pulses": 37,
+  "edges": 10,
+  "prefix": ""
+ },
+ {
+  "key": 205,
+  "clock": 60,
+  "data": 180,
+  "pulses": 100,
+  "edges": 2,
+  "prefix": "??A ??A ??A ??A ??A ??A ???"
+ },
+ {
+  "key": 206,
+  "clock": 180,
+  "data": 60,
+  "pulses": 8,
+  "edges": 12,
+  "prefix": ""
+ },
+ {
+  "key": 207,
+  "clock": 60,
+  "data": 180,
+  "pulses": 63,
+  "edges": 2,
+  "prefix": "89A 63A B5A B3A 60A AFA 06N"
+ },
+ {
+  "key": 208,
+  "clock": 195,
+  "data": 70,
+  "pulses": 14,
+  "edges": 18,
+  "prefix": ""
+ },
+ {
+  "key": 210,
+  "clock": 45,
+  "data": 225,
+  "pulses": 3,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 211,
+  "clock": 185,
+  "data": 230,
+  "pulses": 8,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 212,
+  "clock": 185,
+  "data": 230,
+  "pulses": 6,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 213,
+  "clock": 230,
+  "data": 185,
+  "pulses": 69,
+  "edges": 37,
+  "prefix": ""
+ },
+ {
+  "key": 215,
+  "clock": 240,
+  "data": 355,
+  "pulses": 260,
+  "edges": 8,
+  "prefix": "C2A 04A 04? C3A 00A 01A B0N C2A 03A 00A"
+ },
+ {
+  "key": 216,
+  "clock": 240,
+  "data": 355,
+  "pulses": 63,
+  "edges": 2,
+  "prefix": "B1A 34A FCA 4FA 45A 5BA EBN"
+ },
+ {
+  "key": 217,
+  "clock": 355,
+  "data": 240,
+  "pulses": 1,
+  "edges": 3,
+  "prefix": ""
+ },
+ {
+  "key": 219,
+  "clock": 240,
+  "data": 355,
+  "pulses": 12,
+  "edges": 1,
+  "prefix": "98A",
+  "expected": "98A",
+  "match": true
+ },
+ {
+  "key": 220,
+  "clock": 300,
+  "data": 60,
+  "pulses": 14,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 223,
+  "clock": 130,
+  "data": 155,
+  "pulses": 16,
+  "edges": 2,
+  "prefix": "08A"
+ },
+ {
+  "key": 224,
+  "clock": 155,
+  "data": 130,
+  "pulses": 2,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 235,
+  "clock": 65,
+  "data": 205,
+  "pulses": 7,
+  "edges": 4,
+  "prefix": ""
+ },
+ {
+  "key": 236,
+  "clock": 65,
+  "data": 190,
+  "pulses": 4,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 238,
+  "clock": 180,
+  "data": 40,
+  "pulses": 21,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 244,
+  "clock": 195,
+  "data": 95,
+  "pulses": 10,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 246,
+  "clock": 60,
+  "data": 110,
+  "pulses": 2,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 247,
+  "clock": 185,
+  "data": 135,
+  "pulses": 16,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 248,
+  "clock": 215,
+  "data": 240,
+  "pulses": 28,
+  "edges": 3,
+  "prefix": "00A 00A 01?"
+ },
+ {
+  "key": 257,
+  "clock": 60,
+  "data": 110,
+  "pulses": 99,
+  "edges": 2,
+  "prefix": "40A C0A 18A 1FN DFN DFN DFN DFN DFN 7FN"
+ },
+ {
+  "key": 258,
+  "clock": 60,
+  "data": 180,
+  "pulses": 4,
+  "edges": 2,
+  "prefix": ""
+ },
+ {
+  "key": 263,
+  "clock": 85,
+  "data": 180,
+  "pulses": 14,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 264,
+  "clock": 180,
+  "data": 60,
+  "pulses": 9,
+  "edges": 2,
+  "prefix": "7CA",
+  "expected": "7CA",
+  "match": true,
+  "eventSequence": [
+   "START",
+   "STOP"
+  ],
+  "visibleMatch": true
+ },
+ {
+  "key": 265,
+  "clock": 60,
+  "data": 180,
+  "pulses": 26,
+  "edges": 2,
+  "prefix": ""
+ },
+ {
+  "key": 275,
+  "clock": 60,
+  "data": 180,
+  "pulses": 9,
+  "edges": 1,
+  "prefix": "8EA",
+  "expected": "8EA",
+  "match": true
+ },
+ {
+  "key": 276,
+  "clock": 60,
+  "data": 180,
+  "pulses": 9,
+  "edges": 2,
+  "prefix": "8E?",
+  "expected": "8E?",
+  "match": true
+ },
+ {
+  "key": 282,
+  "clock": 30,
+  "data": 55,
+  "pulses": 24,
+  "edges": 1,
+  "prefix": "D9N"
+ },
+ {
+  "key": 287,
+  "clock": 210,
+  "data": 60,
+  "pulses": 246,
+  "edges": 2,
+  "prefix": ""
+ },
+ {
+  "key": 290,
+  "clock": 200,
+  "data": 0,
+  "pulses": 104,
+  "edges": 4,
+  "prefix": ""
+ },
+ {
+  "key": 294,
+  "clock": 200,
+  "data": 0,
+  "pulses": 98,
+  "edges": 8,
+  "prefix": "7FN"
+ },
+ {
+  "key": 297,
+  "clock": 175,
+  "data": 55,
+  "pulses": 19,
+  "edges": 2,
+  "prefix": "45A A8N"
+ },
+ {
+  "key": 300,
+  "clock": 155,
+  "data": 0,
+  "pulses": 25,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 303,
+  "clock": 220,
+  "data": 0,
+  "pulses": 8,
+  "edges": 2,
+  "prefix": ""
+ },
+ {
+  "key": 309,
+  "clock": 60,
+  "data": 180,
+  "pulses": 8,
+  "edges": 1,
+  "prefix": "AE?",
+  "expected": "AE?",
+  "match": true
+ },
+ {
+  "key": 310,
+  "clock": 60,
+  "data": 180,
+  "pulses": 16,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 311,
+  "clock": 60,
+  "data": 180,
+  "pulses": 32,
+  "edges": 3,
+  "prefix": "AFA 00A 01?"
+ },
+ {
+  "key": 314,
+  "clock": 60,
+  "data": 180,
+  "pulses": 21,
+  "edges": 3,
+  "prefix": "D7N 80?"
+ },
+ {
+  "key": 315,
+  "clock": 60,
+  "data": 180,
+  "pulses": 19,
+  "edges": 2,
+  "prefix": ""
+ },
+ {
+  "key": 316,
+  "clock": 60,
+  "data": 180,
+  "pulses": 20,
+  "edges": 2,
+  "prefix": ""
+ },
+ {
+  "key": 317,
+  "clock": 60,
+  "data": 180,
+  "pulses": 21,
+  "edges": 3,
+  "prefix": ""
+ },
+ {
+  "key": 323,
+  "clock": 355,
+  "data": 240,
+  "pulses": 9,
+  "edges": 1,
+  "prefix": "D0N"
+ },
+ {
+  "key": 324,
+  "clock": 60,
+  "data": 180,
+  "pulses": 27,
+  "edges": 2,
+  "prefix": "6BA FFN FFA"
+ },
+ {
+  "key": 325,
+  "clock": 60,
+  "data": 180,
+  "pulses": 27,
+  "edges": 2,
+  "prefix": "6AA 11A 85A"
+ },
+ {
+  "key": 329,
+  "clock": 20,
+  "data": 205,
+  "pulses": 8,
+  "edges": 2,
+  "prefix": "A0?"
+ },
+ {
+  "key": 330,
+  "clock": 20,
+  "data": 205,
+  "pulses": 9,
+  "edges": 2,
+  "prefix": "A0A"
+ },
+ {
+  "key": 331,
+  "clock": 65,
+  "data": 215,
+  "pulses": 17,
+  "edges": 28,
+  "prefix": "00A"
+ },
+ {
+  "key": 332,
+  "clock": 65,
+  "data": 195,
+  "pulses": 30,
+  "edges": 13,
+  "prefix": ""
+ },
+ {
+  "key": 335,
+  "clock": 20,
+  "pulses": 0,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 341,
+  "clock": 110,
+  "data": 280,
+  "pulses": 36,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 342,
+  "clock": 110,
+  "data": 280,
+  "pulses": 9,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 346,
+  "clock": 120,
+  "data": 35,
+  "pulses": 0,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 347,
+  "clock": 35,
+  "data": 210,
+  "pulses": 15,
+  "edges": 1,
+  "prefix": "???"
+ },
+ {
+  "key": 348,
+  "clock": 120,
+  "data": 35,
+  "pulses": 1,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 350,
+  "clock": 80,
+  "data": 190,
+  "pulses": 9,
+  "edges": 5,
+  "prefix": "34N",
+  "expected": "34N",
+  "match": true
+ },
+ {
+  "key": 351,
+  "clock": 240,
+  "data": 190,
+  "pulses": 11,
+  "edges": 4,
+  "prefix": "",
+  "expected": "34N",
+  "match": false,
+  "manualObservation": "34N",
+  "manualMatch": true,
+  "manualExpected": "34N"
+ },
+ {
+  "key": 353,
+  "clock": 0,
+  "data": 110,
+  "pulses": 129,
+  "edges": 3,
+  "prefix": "00A"
+ },
+ {
+  "key": 355,
+  "clock": 220,
+  "data": 95,
+  "pulses": 2,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 370,
+  "clock": 120,
+  "data": 180,
+  "pulses": 3,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 371,
+  "clock": 55,
+  "data": 300,
+  "pulses": 38,
+  "edges": 4,
+  "prefix": "FFA FFA 7FN 7FN"
+ },
+ {
+  "key": 372,
+  "clock": 55,
+  "data": 300,
+  "pulses": 28,
+  "edges": 6,
+  "prefix": ""
+ },
+ {
+  "key": 373,
+  "clock": 55,
+  "data": 300,
+  "pulses": 25,
+  "edges": 7,
+  "prefix": ""
+ },
+ {
+  "key": 374,
+  "clock": 180,
+  "data": 300,
+  "pulses": 11,
+  "edges": 2,
+  "prefix": ""
+ },
+ {
+  "key": 375,
+  "clock": 55,
+  "data": 300,
+  "pulses": 39,
+  "edges": 4,
+  "prefix": "7FN 7F? 7FN"
+ },
+ {
+  "key": 376,
+  "clock": 180,
+  "data": 300,
+  "pulses": 10,
+  "edges": 2,
+  "prefix": ""
+ },
+ {
+  "key": 377,
+  "clock": 55,
+  "data": 300,
+  "pulses": 35,
+  "edges": 9,
+  "prefix": ""
+ },
+ {
+  "key": 385,
+  "clock": 300,
+  "data": 60,
+  "pulses": 90,
+  "edges": 5,
+  "prefix": "80A 0FA 01A 80A 00A 81A 47A 64A 1FA 74N"
+ },
+ {
+  "key": 386,
+  "clock": 300,
+  "data": 60,
+  "pulses": 6,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 387,
+  "clock": 60,
+  "data": 300,
+  "pulses": 11,
+  "edges": 2,
+  "prefix": "3AN"
+ },
+ {
+  "key": 388,
+  "clock": 60,
+  "data": 300,
+  "pulses": 2,
+  "edges": 2,
+  "prefix": ""
+ },
+ {
+  "key": 390,
+  "clock": 45,
+  "data": 135,
+  "pulses": 21,
+  "edges": 1,
+  "prefix": "70A ABA"
+ },
+ {
+  "key": 391,
+  "clock": 45,
+  "data": 135,
+  "pulses": 21,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 392,
+  "clock": 45,
+  "data": 135,
+  "pulses": 20,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 395,
+  "clock": 45,
+  "data": 135,
+  "pulses": 24,
+  "edges": 2,
+  "prefix": ""
+ },
+ {
+  "key": 402,
+  "clock": 180,
+  "data": 65,
+  "pulses": 16,
+  "edges": 1,
+  "prefix": "6CA"
+ },
+ {
+  "key": 403,
+  "clock": 175,
+  "data": 65,
+  "pulses": 5,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 404,
+  "clock": 175,
+  "data": 65,
+  "pulses": 16,
+  "edges": 1,
+  "prefix": "6DA"
+ },
+ {
+  "key": 405,
+  "clock": 175,
+  "data": 65,
+  "pulses": 13,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 418,
+  "clock": 305,
+  "data": 230,
+  "pulses": 15,
+  "edges": 6,
+  "prefix": ""
+ },
+ {
+  "key": 419,
+  "clock": 55,
+  "data": 280,
+  "pulses": 28,
+  "edges": 10,
+  "prefix": ""
+ },
+ {
+  "key": 427,
+  "clock": 210,
+  "data": 20,
+  "pulses": 138,
+  "edges": 18,
+  "prefix": "??A ??A ??A ??A ??? ??? ??? ??? ??A ???"
+ },
+ {
+  "key": 428,
+  "clock": 65,
+  "data": 210,
+  "pulses": 42,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 429,
+  "clock": 55,
+  "data": 215,
+  "pulses": 1,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 430,
+  "clock": 215,
+  "data": 55,
+  "pulses": 65,
+  "edges": 12,
+  "prefix": ""
+ },
+ {
+  "key": 436,
+  "clock": 240,
+  "data": 180,
+  "pulses": 11,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 440,
+  "clock": 0,
+  "data": 120,
+  "pulses": 3,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 441,
+  "clock": 185,
+  "data": 85,
+  "pulses": 12,
+  "edges": 3,
+  "prefix": "C0N",
+  "expected": "C0N",
+  "match": true
+ },
+ {
+  "key": 445,
+  "clock": 60,
+  "data": 180,
+  "pulses": 5,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 446,
+  "clock": 195,
+  "data": 220,
+  "pulses": 7,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 447,
+  "clock": 195,
+  "data": 65,
+  "pulses": 9,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 448,
+  "clock": 220,
+  "data": 180,
+  "pulses": 4,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 455,
+  "clock": 50,
+  "data": 195,
+  "pulses": 1,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 463,
+  "clock": 300,
+  "data": 0,
+  "pulses": 60,
+  "edges": 4,
+  "prefix": "??N FFN"
+ },
+ {
+  "key": 467,
+  "clock": 60,
+  "data": 180,
+  "pulses": 39,
+  "edges": 6,
+  "prefix": "90A 00A"
+ },
+ {
+  "key": 471,
+  "clock": 240,
+  "data": 60,
+  "pulses": 4,
+  "edges": 2,
+  "prefix": ""
+ },
+ {
+  "key": 487,
+  "clock": 110,
+  "data": 60,
+  "pulses": 9,
+  "edges": 1,
+  "prefix": "A0N"
+ },
+ {
+  "key": 491,
+  "clock": 195,
+  "data": 50,
+  "pulses": 34,
+  "edges": 4,
+  "prefix": ""
+ },
+ {
+  "key": 493,
+  "clock": 50,
+  "data": 195,
+  "pulses": 8,
+  "edges": 3,
+  "prefix": ""
+ },
+ {
+  "key": 494,
+  "clock": 50,
+  "data": 195,
+  "pulses": 14,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 495,
+  "clock": 50,
+  "data": 195,
+  "pulses": 9,
+  "edges": 3,
+  "prefix": "???"
+ },
+ {
+  "key": 500,
+  "clock": 60,
+  "data": 180,
+  "pulses": 16,
+  "edges": 67,
+  "prefix": ""
+ },
+ {
+  "key": 511,
+  "clock": 180,
+  "data": 60,
+  "pulses": 11,
+  "edges": 2,
+  "prefix": "78A",
+  "expected": "78A",
+  "match": true
+ },
+ {
+  "key": 512,
+  "clock": 180,
+  "data": 60,
+  "pulses": 12,
+  "edges": 2,
+  "prefix": "78A",
+  "expected": "78A",
+  "match": true
+ },
+ {
+  "key": 513,
+  "clock": 180,
+  "data": 60,
+  "pulses": 20,
+  "edges": 4,
+  "prefix": ""
+ },
+ {
+  "key": 519,
+  "clock": 220,
+  "data": 195,
+  "pulses": 7,
+  "edges": 2,
+  "prefix": ""
+ },
+ {
+  "key": 520,
+  "clock": 85,
+  "data": 190,
+  "pulses": 16,
+  "edges": 5,
+  "prefix": ""
+ },
+ {
+  "key": 521,
+  "clock": 225,
+  "data": 200,
+  "pulses": 44,
+  "edges": 3,
+  "prefix": "00N F0A 1FA 00A"
+ },
+ {
+  "key": 522,
+  "clock": 225,
+  "data": 70,
+  "pulses": 52,
+  "edges": 2,
+  "prefix": "??A 00? 00A 00A"
+ },
+ {
+  "key": 523,
+  "clock": 75,
+  "data": 200,
+  "pulses": 9,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 550,
+  "clock": 60,
+  "data": 180,
+  "pulses": 27,
+  "edges": 2,
+  "prefix": "50A 09A 40A",
+  "expected": "50A 09A 40A",
+  "match": true,
+  "eventSequence": [
+   "START",
+   "STOP"
+  ],
+  "visibleMatch": true
+ },
+ {
+  "key": 551,
+  "clock": 60,
+  "data": 180,
+  "pulses": 36,
+  "edges": 4,
+  "prefix": "50A 37A 51A 82N",
+  "expected": "50A 37A 51A 82N",
+  "match": true,
+  "eventSequence": [
+   "START",
+   "STOP",
+   "START",
+   "STOP"
+  ],
+  "visibleMatch": true
+ },
+ {
+  "key": 552,
+  "clock": 215,
+  "data": 110,
+  "pulses": 9,
+  "edges": 2,
+  "prefix": "10N"
+ },
+ {
+  "key": 553,
+  "clock": 215,
+  "data": 110,
+  "pulses": 9,
+  "edges": 2,
+  "prefix": "10N"
+ },
+ {
+  "key": 554,
+  "clock": 215,
+  "data": 350,
+  "pulses": 10,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 555,
+  "clock": 215,
+  "data": 110,
+  "pulses": 1,
+  "edges": 8,
+  "prefix": ""
+ },
+ {
+  "key": 562,
+  "clock": 185,
+  "data": 65,
+  "pulses": 13,
+  "edges": 1,
+  "prefix": "9CN"
+ },
+ {
+  "key": 564,
+  "clock": 55,
+  "data": 95,
+  "pulses": 9,
+  "edges": 2,
+  "prefix": "16N"
+ },
+ {
+  "key": 565,
+  "clock": 225,
+  "data": 200,
+  "pulses": 5,
+  "edges": 0,
+  "prefix": ""
+ },
+ {
+  "key": 576,
+  "clock": 35,
+  "data": 180,
+  "pulses": 21,
+  "edges": 4,
+  "prefix": "40A 08N"
+ },
+ {
+  "key": 577,
+  "clock": 35,
+  "data": 180,
+  "pulses": 21,
+  "edges": 3,
+  "prefix": "EAA"
+ },
+ {
+  "key": 579,
+  "clock": 330,
+  "data": 60,
+  "pulses": 9,
+  "edges": 2,
+  "prefix": "30N"
+ },
+ {
+  "key": 580,
+  "clock": 45,
+  "data": 135,
+  "pulses": 11,
+  "edges": 1,
+  "prefix": "70A"
+ },
+ {
+  "key": 581,
+  "clock": 45,
+  "data": 135,
+  "pulses": 18,
+  "edges": 3,
+  "prefix": "71A 00N"
+ },
+ {
+  "key": 582,
+  "clock": 45,
+  "data": 135,
+  "pulses": 18,
+  "edges": 3,
+  "prefix": "71A 00N"
+ },
+ {
+  "key": 593,
+  "clock": 45,
+  "data": 205,
+  "pulses": 10,
+  "edges": 0,
+  "prefix": "",
+  "expected": "32A",
+  "match": false,
+  "manualObservation": "32A",
+  "manualMatch": true,
+  "manualExpected": "32A"
+ },
+ {
+  "key": 594,
+  "clock": 190,
+  "data": 165,
+  "pulses": 10,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 600,
+  "clock": 60,
+  "data": 325,
+  "pulses": 22,
+  "edges": 5,
+  "prefix": "??? 01A"
+ },
+ {
+  "key": 604,
+  "clock": 215,
+  "data": 180,
+  "pulses": 7,
+  "edges": 1,
+  "prefix": ""
+ },
+ {
+  "key": 607,
+  "clock": 215,
+  "data": 190,
+  "pulses": 43,
+  "edges": 4,
+  "prefix": "???"
+ },
+ {
+  "key": 608,
+  "clock": 300,
+  "data": 60,
+  "pulses": 10,
+  "edges": 6,
+  "prefix": "E8?"
+ },
+ {
+  "key": 610,
+  "clock": 35,
+  "data": 180,
+  "pulses": 18,
+  "edges": 2,
+  "prefix": "40? 04N",
+  "expected": "40A",
+  "match": false
+ }
+]

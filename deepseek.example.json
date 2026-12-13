@@ -1,0 +1,10 @@
+{
+  "enabled": false,
+  "provider": "deepseek-intranet",
+  "baseUrl": "",
+  "model": "",
+  "credentialEnvironmentVariable": "PMBUS_INTERNAL_API_KEY",
+  "allowImages": false,
+  "allowProjectFiles": false,
+  "allowExternalNetwork": false
+}

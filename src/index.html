@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>PMBus 波形分析仪</title>
+<style>/*STYLE*/</style>
+<body>
+<header>
+ <div class="brand"><svg width="33" height="33" viewBox="0 0 34 34"><rect width="34" height="34" rx="9" fill="#2055df"/><path d="M5 21h5V10h7v14h7V13h5" stroke="white" stroke-width="2.4" stroke-linejoin="round" fill="none"/></svg>PMBus 波形分析仪</div>
+ <span class="tag">PMBus 1.3</span><i class="sp"></i>
+ <span class="private"><b></b>本地离线</span>
+ <button id="guideOpen">波形参考</button>
+ <button id="help" data-i="help">使用说明</button>
+ <button id="save" data-i="save">保存工程</button>
+ <button id="upload" class="primary" data-i="open">打开图片 / 工程</button>
+ <input type="file" id="file" hidden accept="image/png,image/jpeg,image/bmp,image/webp,.pmbus">
+</header>
+<main>
+<div class="left">
+ <section class="scope">
+  <div class="row heading"><span class="dot"></span><strong id="fileName"></strong><small id="size"></small><i class="sp"></i><select id="examples" title="加载合成示例"></select></div>
+  <div class="row tools">
+   <button data-mode="pan" data-i="pan">平移</button><button data-mode="crop" data-i="crop">框选</button>
+   <button data-mode="ruler" data-i="ruler">标尺</button><button data-mode="anchor" data-i="anchor">锚点</button>
+   <button data-mode="quad" title="手机照片透视校正">校正</button><button id="undo" title="撤销最近一次标注或校准" data-i="undo">撤销</button>
+   <i class="sp"></i><button id="minus" data-i="minus" title="缩小"></button><small id="scale"></small><button id="plus" data-i="plus" title="放大"></button><button id="fit" data-i="fit">适应</button>
+  </div>
+  <div id="drawer" hidden></div>
+  <div class="viewer"><canvas id="plot"></canvas><div id="readout" hidden></div><div id="drop" hidden>松开以加载本地图片或工程</div></div>
+  <div class="row nav">
+   <div class="row" id="filter"><select id="event"><option value="edges">起止条件</option><option>START</option><option>Sr</option><option>STOP</option><option>ACK</option><option>NACK</option><option>ACK?</option></select>
+   <button id="prev" title="上一处" data-i="prev"></button><span id="counter"></span><button id="next" title="下一处" data-i="next"></button></div>
+   <canvas id="overview" title="点击位置跳转，绿色为 START，紫色为 Sr，红色为 STOP"></canvas>
+   <label><input type="checkbox" id="overlay" checked>标注</label>
+  </div>
+ </section>
+ <section class="result">
+  <div class="row title"><h2>帧解析</h2><select id="tx" title="选择事务"></select><span id="frameInfo"></span><i class="sp"></i><small id="quality"></small></div>
+  <div id="tokens"></div>
+  <div class="row bitline" id="details"></div>
+  <div id="partial"></div>
+  <div id="meaning"></div>
+  <div class="row" id="baseline"><button id="pin">设为参考帧</button><button id="removePin" hidden>清除参考</button><div id="comparison"></div></div>
+ </section>
+</div>
+<div class="side">
+ <section class="config">
+  <div class="row title"><h2>识别设置</h2><i class="sp"></i><button id="auto" class="sub" data-i="auto">全自动识别</button></div>
+  <div class="channels">
+   <div class="channel"><span id="sclDot"></span>SCL<select id="scl" aria-label="SCL 颜色"></select><button data-mode="scl" data-i="pick" title="从原图拾取 SCL"></button></div>
+   <div class="channel"><span id="sdaDot"></span>SDA<select id="sda" aria-label="SDA 颜色"></select><button data-mode="sda" data-i="pick" title="从原图拾取 SDA"></button></div>
+  </div>
+  <div class="row between"><small id="estimate"></small><button id="swap" data-i="swap">交换通道</button></div>
+  <div class="params">
+   <label>预期帧型<select id="type"><option value="Auto">自动推断</option></select></label>
+   <label>PEC 校验<select id="pec"><option value="on">开启</option><option value="off">关闭</option><option value="auto">自动</option></select></label>
+   <label>从机地址 · 7 位<input id="address" placeholder="如 0x40" maxlength="4"></label>
+   <label>标称速率<select id="speed"><option value="">未知</option><option value="100">100 kHz</option><option value="400">400 kHz</option><option value="1000">1000 kHz</option></select></label>
+  </div>
+  <details id="cal"><summary>电平与时间校准</summary>
+   <div id="levels" class="params"></div>
+   <div class="params"><label>颜色容差 °<input type="number" id="tol" min="2" max="48" value="17"></label><label>每像素 ns<input type="number" id="time" min="0" step="any" placeholder="可选"></label></div>
+   <div id="timing"></div><div id="measure"></div>
+   <div class="params"><label>已知电压高 · V<input type="number" step="any" id="vHigh" placeholder="如 3.3"></label><label>已知电压低 · V<input type="number" step="any" id="vLow" placeholder="如 0"></label></div><small>输入电压后，悬停查看两通道对应的 Y 电压。</small><br><button id="uncrop">清除框选</button><button id="resetEdit">清除人工校准</button>
+  </details>
+  <details id="dictionary"><summary>命令与数据格式</summary>
+   <small>默认按常用 PMBus 命令解释。厂商私有定义可本地导入覆盖。</small>
+   <div class="params"><label>Linear16 指数<input type="number" id="exp" min="-16" max="15" placeholder="如 -9"></label>
+   <label>数据解释<select id="semantics"><option value="on">启用</option><option value="off">仅原始值</option></select></label></div>
+   <input type="file" id="mapFile" accept=".json" hidden><button id="loadMap">导入 JSON</button><button id="resetMap">移除自定义</button>
+   <small id="mapInfo"></small>
+  </details>
+  <details id="find"><summary>已知数据反向匹配</summary>
+   <small>输入原始字节，地址含 R/W 位。跳过应答位。</small>
+   <div class="row"><input id="prior" placeholder="80 21 34 12"><button id="match" class="sub">查找</button></div>
+   <div id="hits"></div>
+  </details>
+ </section>
+ <section class="diagnosis"><div class="row title"><h2>全图诊断</h2><span id="status"></span></div><div id="issues"></div></section>
+</div>
+</main>
+<footer><span id="hint">拖动平移 · 滚轮缩放 · 双击适应画布 · Ctrl+V 粘贴图片</span><i class="sp"></i>PMBus Analyzer　0.3</footer>
+<dialog><div class="row"><h2>使用说明</h2><i class="sp"></i><button id="close">关闭</button></div>
+<h3>快速定位</h3><p>打开图片，拖入文件或按 Ctrl+V。默认分析整图。若同时显示概览和放大区，用「框选」圈出其中一组。选择起止条件，用箭头跳转，或点击下方概览。SDA 在 SCL 高电平期间下降为 START 候选，上升为 STOP 候选。Sr 表示重复起始。</p>
+<h3>修正识别</h3><p>在右侧选色，或用吸管点击波形。展开电平校准后，可在平移模式拖动电平线。Y 坐标向下增大。按住 Shift 拖动单个采样点。标尺从一个采样中心拖到另一个中心。自适应跟随实际时钟，固定周期适合规则波形和遮挡区域。框选限定分析范围。</p>
+<p>用锚点指定某一拍或补充 / 忽略边沿。局部帧可切换 9 种偏移。点击字节放大，点击位值循环修正 0、1、X。虚线及问号为候选。人工修正会保存在工程中。全自动识别会重置框选、选色、标尺及修正。</p>
+<h3>照片、参考帧与命令</h3><p>手机照片可点校正，依次点画面左上、右上、右下、左下，检查选区再应用。框选和标尺操作以校正后的图为准。再次点校正可恢复原图。</p>
+<p>设为参考帧后打开第二张图，选择事务即可比较。对比逐位检查起止、应答与数值，忽略时钟宽度。参考帧仅保存在本窗口内存。可导入本地 JSON 命令表。数据转换依赖器件定义，显示值请结合手册核对。</p>
+<h3>判断依据</h3><p>帧型自动推断可能有多个解释，排查缺失 PEC 时请选定预期帧型。PEC 开启表示期望携带，自动表示可选。标称速率仅供参考，实测需要填写每像素时间。低电平延长无法仅凭截图确定驱动方。</p>
+<p>图像只在本机处理。工程包含完整图片，请按公司规定保管。内网 DeepSeek 仅预留配置，当前版本无网络调用。</p>
+</dialog>
+<dialog id="guide" aria-labelledby="guideTitle"><div class="row"><h2 id="guideTitle">波形参考</h2><i class="sp"></i><button id="guideClose">关闭</button></div><div id="guideTabs" class="row"></div><div id="guideGraph"></div><h3 id="guideName"></h3><p id="guideText"></p><small id="guideNote"></small></dialog>
+<div id="toast" hidden></div>
+<script>/*CODE*/</script>
+</body></html>

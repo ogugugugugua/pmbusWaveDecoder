@@ -1,0 +1,7 @@
+{
+  "0xD0": {"name":"MFR_EXAMPLE_VOLTAGE","format":"direct","bytes":2,"unit":"V","m":2,"b":0,"R":2},
+  "0xD1": {"name":"MFR_EXAMPLE_VID","format":"vid","bytes":1,"unit":"V","values":{"0":0.8,"1":0.805,"2":0.81}},
+  "0xD2": {"name":"MFR_EXAMPLE_LINEAR16","format":"linear16","bytes":2,"unit":"V","exponent":-9},
+  "0xD3": {"name":"MFR_EXAMPLE_TEMP","format":"linear11","bytes":2,"unit":"°C"},
+  "0xD4": {"name":"MFR_EXAMPLE_TEXT","format":"text"}
+}

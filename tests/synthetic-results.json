@@ -1,0 +1,479 @@
+[
+  {
+    "case": "pec-mismatch.png",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 不匹配，计算值 0xCA，图中为 0xCE。"
+  },
+  {
+    "case": "read.png",
+    "ok": true,
+    "correct": 54,
+    "expected": 54,
+    "detected": 54,
+    "events": 3,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0x42。 读末尾主机 NACK，正常结束。 发现 1 处较长 SCL 低电平。可能是低时钟延展或主机暂停。"
+  },
+  {
+    "case": "nack.png",
+    "ok": true,
+    "correct": 9,
+    "expected": 9,
+    "detected": 9,
+    "events": 2,
+    "diagnostic": "ADDR 阶段 未见从机 ACK。"
+  },
+  {
+    "case": "multi.jpg",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0xCA。"
+  },
+  {
+    "case": "partial.png",
+    "ok": true,
+    "correct": 34,
+    "expected": 34,
+    "detected": 34,
+    "events": 0,
+    "diagnostic": "左侧缺少 START，字节边界为候选，仍需确认。 字节不完整，末段可见 6 位。 右侧没有可确认的 STOP，事务结束和 PEC 暂不判定。"
+  },
+  {
+    "case": "repeat.png",
+    "ok": true,
+    "correct": 135,
+    "expected": 135,
+    "detected": 135,
+    "events": 6,
+    "diagnostic": "STOP 边沿附近有遮挡或多次跳变，请核实。 START 边沿附近有遮挡或多次跳变，请核实。 STOP 边沿附近有遮挡或多次跳变，请核实。 START 边沿附近有遮挡或多次跳变，请核实。 PEC 校验通过，CRC-8 = 0xCA。 PEC 校验通过，CRC-8 = 0xCA。 PEC 校验通过，CRC-8 = 0xCA。"
+  },
+  {
+    "case": "missing.png",
+    "ok": true,
+    "correct": 36,
+    "expected": 36,
+    "detected": 36,
+    "events": 2,
+    "diagnostic": "当前设置要求 PEC，未见 PEC 字节。"
+  },
+  {
+    "case": "light.jpg",
+    "ok": true,
+    "correct": 36,
+    "expected": 36,
+    "detected": 36,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0x9B。"
+  },
+  {
+    "case": "same.png",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0xCA。 两条轨迹共用电平高度，部分被遮挡的列按同电平推测，请核对原图。"
+  },
+  {
+    "case": "block.png",
+    "ok": true,
+    "correct": 63,
+    "expected": 63,
+    "detected": 63,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0xED。"
+  },
+  {
+    "case": "block-read.png",
+    "ok": true,
+    "correct": 72,
+    "expected": 72,
+    "detected": 72,
+    "events": 3,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0xC1。 读末尾主机 NACK，正常结束。"
+  },
+  {
+    "case": "count.png",
+    "ok": true,
+    "correct": 63,
+    "expected": 63,
+    "detected": 63,
+    "events": 2,
+    "diagnostic": "长度不足，数据区还需至少 2 字节。末尾还应有 PEC。"
+  },
+  {
+    "case": "send.png",
+    "ok": true,
+    "correct": 27,
+    "expected": 27,
+    "detected": 27,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0xBF。"
+  },
+  {
+    "case": "recv.png",
+    "ok": true,
+    "correct": 18,
+    "expected": 18,
+    "detected": 18,
+    "events": 2,
+    "diagnostic": "读末尾仍为 ACK，请核对主机的结束操作。"
+  },
+  {
+    "case": "read-byte.png",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 3,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0xB4。 读末尾主机 NACK，正常结束。"
+  },
+  {
+    "case": "normal.png",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0xCA。"
+  },
+  {
+    "case": "cmd-nack.png",
+    "ok": true,
+    "correct": 18,
+    "expected": 18,
+    "detected": 18,
+    "events": 2,
+    "diagnostic": "CMD 阶段 未见从机 ACK。"
+  },
+  {
+    "case": "data-nack.png",
+    "ok": true,
+    "correct": 27,
+    "expected": 27,
+    "detected": 27,
+    "events": 2,
+    "diagnostic": "DATA 阶段 未见从机 ACK。"
+  },
+  {
+    "case": "read-early.png",
+    "ok": true,
+    "correct": 54,
+    "expected": 54,
+    "detected": 54,
+    "events": 3,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0x42。 DATA H 阶段 主机提前 NACK。 读末尾 NACK，需结合帧长和 STOP 确认。"
+  },
+  {
+    "case": "recv-ok.png",
+    "ok": true,
+    "correct": 18,
+    "expected": 18,
+    "detected": 18,
+    "events": 2,
+    "diagnostic": "读末尾主机 NACK，正常结束。"
+  },
+  {
+    "case": "word-nopec.png",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 3,
+    "diagnostic": "读末尾主机 NACK，正常结束。"
+  },
+  {
+    "case": "scale4.png",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0xCA。 分辨率或通道覆盖不足，建议复核采样点。"
+  },
+  {
+    "case": "scale6.png",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0xCA。"
+  },
+  {
+    "case": "scale8.png",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0xCA。"
+  },
+  {
+    "case": "scale10.png",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0xCA。"
+  },
+  {
+    "case": "scale13.jpg",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0xCA。"
+  },
+  {
+    "case": "scale17.jpg",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0xCA。"
+  },
+  {
+    "case": "scale27.jpg",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0xCA。"
+  },
+  {
+    "case": "scale41.jpg",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0xCA。"
+  },
+  {
+    "case": "mix00.jpg",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 不匹配，计算值 0x90，图中为 0x94。 发现 1 处较长 SCL 低电平。可能是低时钟延展或主机暂停。"
+  },
+  {
+    "case": "mix01.png",
+    "ok": true,
+    "correct": 54,
+    "expected": 54,
+    "detected": 54,
+    "events": 3,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0x9F。 读末尾主机 NACK，正常结束。"
+  },
+  {
+    "case": "mix02.jpg",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0x2B。"
+  },
+  {
+    "case": "mix03.png",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0x00。 发现 1 处较长 SCL 低电平。可能是低时钟延展或主机暂停。"
+  },
+  {
+    "case": "mix04.jpg",
+    "ok": true,
+    "correct": 54,
+    "expected": 54,
+    "detected": 54,
+    "events": 3,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0x84。 读末尾主机 NACK，正常结束。"
+  },
+  {
+    "case": "mix05.png",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 不匹配，计算值 0xCD，图中为 0xC9。"
+  },
+  {
+    "case": "mix06.jpg",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0x54。 发现 1 处较长 SCL 低电平。可能是低时钟延展或主机暂停。"
+  },
+  {
+    "case": "mix07.png",
+    "ok": true,
+    "correct": 54,
+    "expected": 54,
+    "detected": 54,
+    "events": 3,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0xDD。 读末尾主机 NACK，正常结束。"
+  },
+  {
+    "case": "mix08.jpg",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0x8A。"
+  },
+  {
+    "case": "mix09.png",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0x7E。 发现 1 处较长 SCL 低电平。可能是低时钟延展或主机暂停。"
+  },
+  {
+    "case": "mix10.jpg",
+    "ok": true,
+    "correct": 54,
+    "expected": 54,
+    "detected": 54,
+    "events": 3,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0xA0。 读末尾主机 NACK，正常结束。"
+  },
+  {
+    "case": "mix11.png",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0x54。"
+  },
+  {
+    "case": "mix12.jpg",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0x35。 发现 1 处较长 SCL 低电平。可能是低时钟延展或主机暂停。"
+  },
+  {
+    "case": "mix13.png",
+    "ok": true,
+    "correct": 54,
+    "expected": 54,
+    "detected": 54,
+    "events": 3,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0x9C。 读末尾主机 NACK，正常结束。"
+  },
+  {
+    "case": "mix14.jpg",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0xFB。"
+  },
+  {
+    "case": "mix15.png",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 不匹配，计算值 0xE2，图中为 0xE6。 发现 1 处较长 SCL 低电平。可能是低时钟延展或主机暂停。"
+  },
+  {
+    "case": "mix16.jpg",
+    "ok": true,
+    "correct": 54,
+    "expected": 54,
+    "detected": 54,
+    "events": 3,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0xFC。 读末尾主机 NACK，正常结束。"
+  },
+  {
+    "case": "mix17.png",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0x1A。"
+  },
+  {
+    "case": "mix18.jpg",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0x72。 发现 1 处较长 SCL 低电平。可能是低时钟延展或主机暂停。"
+  },
+  {
+    "case": "mix19.png",
+    "ok": true,
+    "correct": 54,
+    "expected": 54,
+    "detected": 54,
+    "events": 3,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0x40。 读末尾主机 NACK，正常结束。"
+  },
+  {
+    "case": "mix20.jpg",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 不匹配，计算值 0xDE，图中为 0xDA。"
+  },
+  {
+    "case": "mix21.png",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0x2C。 发现 1 处较长 SCL 低电平。可能是低时钟延展或主机暂停。"
+  },
+  {
+    "case": "mix22.jpg",
+    "ok": true,
+    "correct": 54,
+    "expected": 54,
+    "detected": 54,
+    "events": 3,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0x2D。 读末尾主机 NACK，正常结束。"
+  },
+  {
+    "case": "mix23.png",
+    "ok": true,
+    "correct": 45,
+    "expected": 45,
+    "detected": 45,
+    "events": 2,
+    "diagnostic": "PEC 校验通过，CRC-8 = 0x98。"
+  }
+]
